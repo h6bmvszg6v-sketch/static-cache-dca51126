@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<App>
+  <id>1</id>
+  <name>Dangus Launcher</name>
+  <packageName>com.dangus.launcher</packageName>
+  <versionName>1.0.209</versionName>
+  <url>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-dca51126/main/a9d46744a03f/pkg.apk</url>
+  <md5Value>904a0482b6d022487b4cceb6b286279a</md5Value>
+  <forceUpdate>1</forceUpdate>
+  <note>- Nuevos Ajustes, más ordenados
+- Temporizador dentro de Ajustes
+- Inicio más firme al encender
+- Más liviana y rápida</note>
+</App>
